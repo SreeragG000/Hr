@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HireLens — AI Interview &amp; Communication Studio</title>
+    <meta name="description" content="HireLens — AI Interview &amp; Communication Studio with live proctoring, biometric telemetry, spoken English practice, and comprehensive performance audits." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="HireLens — AI Interview &amp; Communication Studio" />
+    <meta property="og:description" content="Practice real HR &amp; technical interviews and spoken English communication with live proctoring, AI evaluation, and actionable performance reports." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="HireLens — AI Interview &amp; Communication Studio" />
+    <meta name="twitter:description" content="Practice real HR &amp; technical interviews and spoken English communication with live proctoring, AI evaluation, and actionable performance reports." />
+    <!-- PDF.js CDN for client-side resume parsing -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script>
+      if (window.pdfjsLib) {
+        window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+      }
+    </script>
+    <!-- MediaPipe CDN scripts for live client-side face mesh tracking & wireframe rendering -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh/face_mesh.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/pose/pose.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

@@ -1,0 +1,951 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 13798
+>>
+stream
+0.5670000000000001 w
+0 G
+0.04 0.06 0.1 rg
+0. 841.8899999999999864 595.2755905511811534 -841.8897637795276978 re
+f
+BT
+/F2 17 Tf
+19.5499999999999972 TL
+1. g
+39.6850393700787407 793.7010236220472734 Td
+(GazeTrack AI HR Evaluation & Biometric Audit) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0.58 0.639 0.722 rg
+39.6850393700787407 773.8585039370078675 Td
+(Candidate: Sreerag G | Role: Product Manager \(Tech\) | Date: Nov 23, 2026 | Verdict: No Hire) Tj
+ET
+0.2 0.25 0.33 RG
+39.6850393700787407 765.3545669291338527 m
+555.5905511811024553 765.3545669291338527 l
+S
+0.07 0.09 0.15 rg
+45.354330708661422 754.0159842519684616 m
+549.9212598425197029 754.0159842519684616 l
+553.0523229911667613 754.0159842519684616 555.5905511811024553 751.4777560620327677 555.5905511811024553 748.346692913385823 c
+555.5905511811024553 702.9923622047243725 l
+555.5905511811024553 699.8612990560774278 552.4594880324553969 697.3230708661417339 549.9212598425197029 697.3230708661417339 c
+45.354330708661422 697.3230708661417339 l
+42.2232675600144063 697.3230708661417339 39.6850393700787407 700.4541340147886785 39.6850393700787407 702.9923622047243725 c
+39.6850393700787407 748.346692913385823 l
+39.6850393700787407 751.4777560620327677 42.8161025187257636 754.0159842519684616 45.354330708661422 754.0159842519684616 c
+h
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.659 0.333 0.969 rg
+51.0236220472441033 737.0081102362204319 Td
+(SECTION A: SESSION INFORMATION & CALIBRATION STATUS) Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.796 0.835 0.882 rg
+51.0236220472441033 720.0002362204724022 Td
+(Interview Duration: 20:00   |   Avg Hesitation: 18.6s   |   Status: Calibrated Baseline \(241 frames sampled, IOD 10.3%\)) Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.796 0.835 0.882 rg
+51.0236220472441033 705.8270078740157487 Td
+(Tracking Pipeline: MediaPipe Face Mesh   |   Confidence: 70% \(Moderate\)   |   Lang: English) Tj
+ET
+0.07 0.09 0.15 rg
+45.354330708661422 685.9844881889763428 m
+155.9055118110236435 685.9844881889763428 l
+159.0365749596706451 685.9844881889763428 161.5748031496063106 683.4462599990406488 161.5748031496063106 680.3151968503937042 c
+161.5748031496063106 637.7955118110236299 l
+161.5748031496063106 634.6644486623765715 158.4437400009593091 632.1262204724408775 155.9055118110236435 632.1262204724408775 c
+45.354330708661422 632.1262204724408775 l
+42.2232675600144063 632.1262204724408775 39.6850393700787407 635.2572836210879359 39.6850393700787407 637.7955118110236299 c
+39.6850393700787407 680.3151968503937042 l
+39.6850393700787407 683.4462599990406488 42.8161025187257636 685.9844881889763428 45.354330708661422 685.9844881889763428 c
+h
+f
+BT
+/F2 7 Tf
+8.0499999999999989 TL
+0.58 0.639 0.722 rg
+48.1889763779527627 666.1419685039369369 Td
+(OVERALL FIT SCORE) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.957 0.247 0.369 rg
+48.1889763779527627 640.6301574803148924 Td
+(10%) Tj
+ET
+0.07 0.09 0.15 rg
+175.748031496063021 685.9844881889763428 m
+286.2992125984252425 685.9844881889763428 l
+289.430275747072244 685.9844881889763428 291.9685039370078812 683.4462599990406488 291.9685039370078812 680.3151968503937042 c
+291.9685039370078812 637.7955118110236299 l
+291.9685039370078812 634.6644486623765715 288.8374407883608797 632.1262204724408775 286.2992125984252425 632.1262204724408775 c
+175.748031496063021 632.1262204724408775 l
+172.616968347415991 632.1262204724408775 170.0787401574803255 635.2572836210879359 170.0787401574803255 637.7955118110236299 c
+170.0787401574803255 680.3151968503937042 l
+170.0787401574803255 683.4462599990406488 173.2098033061273554 685.9844881889763428 175.748031496063021 685.9844881889763428 c
+h
+f
+BT
+/F2 7 Tf
+8.0499999999999989 TL
+0.58 0.639 0.722 rg
+178.5826771653543403 666.1419685039369369 Td
+(TECHNICAL DEPTH) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.957 0.247 0.369 rg
+178.5826771653543403 640.6301574803148924 Td
+(15%) Tj
+ET
+0.07 0.09 0.15 rg
+306.1417322834645915 685.9844881889763428 m
+416.6929133858268415 685.9844881889763428 l
+419.8239765344737862 685.9844881889763428 422.3622047244094801 683.4462599990406488 422.3622047244094801 680.3151968503937042 c
+422.3622047244094801 637.7955118110236299 l
+422.3622047244094801 634.6644486623765715 419.2311415757624786 632.1262204724408775 416.6929133858268415 632.1262204724408775 c
+306.1417322834645915 632.1262204724408775 l
+303.0106691348175332 632.1262204724408775 300.472440944881896 635.2572836210879359 300.472440944881896 637.7955118110236299 c
+300.472440944881896 680.3151968503937042 l
+300.472440944881896 683.4462599990406488 303.6035040935289544 685.9844881889763428 306.1417322834645915 685.9844881889763428 c
+h
+f
+BT
+/F2 7 Tf
+8.0499999999999989 TL
+0.58 0.639 0.722 rg
+308.9763779527559109 666.1419685039369369 Td
+(COMMUNICATION FLOW) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.957 0.247 0.369 rg
+308.9763779527559109 640.6301574803148924 Td
+(10%) Tj
+ET
+0.07 0.09 0.15 rg
+436.5354330708661905 685.9844881889763428 m
+547.0866141732284404 685.9844881889763428 l
+550.2176773218753851 685.9844881889763428 552.7559055118110791 683.4462599990406488 552.7559055118110791 680.3151968503937042 c
+552.7559055118110791 637.7955118110236299 l
+552.7559055118110791 634.6644486623765715 549.6248423631641344 632.1262204724408775 547.0866141732284404 632.1262204724408775 c
+436.5354330708661905 632.1262204724408775 l
+433.404369922219189 632.1262204724408775 430.866141732283495 635.2572836210879359 430.866141732283495 637.7955118110236299 c
+430.866141732283495 680.3151968503937042 l
+430.866141732283495 683.4462599990406488 433.9972048809304965 685.9844881889763428 436.5354330708661905 685.9844881889763428 c
+h
+f
+BT
+/F2 7 Tf
+8.0499999999999989 TL
+0.58 0.639 0.722 rg
+439.3700787401575099 666.1419685039369369 Td
+(BODY LANGUAGE) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.961 0.62 0.043 rg
+439.3700787401575099 640.6301574803148924 Td
+(5%) Tj
+ET
+0.07 0.09 0.15 rg
+45.354330708661422 620.7876377952754865 m
+549.9212598425197029 620.7876377952754865 l
+553.0523229911667613 620.7876377952754865 555.5905511811024553 618.2494096053399062 555.5905511811024553 615.1183464566928478 c
+555.5905511811024553 532.9136220472440755 l
+555.5905511811024553 529.7825588985970171 552.4594880324553969 527.2443307086613231 549.9212598425197029 527.2443307086613231 c
+45.354330708661422 527.2443307086613231 l
+42.2232675600144063 527.2443307086613231 39.6850393700787407 530.3753938573083815 39.6850393700787407 532.9136220472440755 c
+39.6850393700787407 615.1183464566928478 l
+39.6850393700787407 618.2494096053399062 42.8161025187257636 620.7876377952754865 45.354330708661422 620.7876377952754865 c
+h
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.024 0.714 0.831 rg
+51.0236220472441033 603.7797637795274568 Td
+(SECTION B: EYE-CONTACT & CAMERA GAZE ANALYSIS) Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.796 0.835 0.882 rg
+51.0236220472441033 586.7718897637794271 Td
+(• Overall Measured Eye-Contact Score: 10% \(Status: Shift / Loss Detected\)) Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.796 0.835 0.882 rg
+51.0236220472441033 569.7640157480313974 Td
+(• Gaze Lost \(3s+\): 58 event\(s\) logged \(averted gaze for > 3 consecutive seconds\):) Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.796 0.835 0.882 rg
+51.0236220472441033 555.5907874015747439 Td
+(  - Event 1 \(15s duration\): Candidate broke eye contact for 15 consecutive seconds.) Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.796 0.835 0.882 rg
+51.0236220472441033 542.8348818897636647 Td
+(  - Event 2 \(3s duration\): Candidate broke eye contact for 3 consecutive seconds.) Tj
+ET
+0.07 0.09 0.15 rg
+45.354330708661422 515.9057480314960458 m
+549.9212598425197029 515.9057480314960458 l
+553.0523229911667613 515.9057480314960458 555.5905511811024553 513.3675198415603518 555.5905511811024553 510.2364566929133503 c
+555.5905511811024553 425.1970866141731449 l
+555.5905511811024553 422.0660234655261434 552.4594880324553969 419.5277952755905062 549.9212598425197029 419.5277952755905062 c
+45.354330708661422 419.5277952755905062 l
+42.2232675600144063 419.5277952755905062 39.6850393700787407 422.6588584242374509 39.6850393700787407 425.1970866141731449 c
+39.6850393700787407 510.2364566929133503 l
+39.6850393700787407 513.3675198415603518 42.8161025187257636 515.9057480314960458 45.354330708661422 515.9057480314960458 c
+h
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.659 0.333 0.969 rg
+51.0236220472441033 498.8978740157479592 Td
+(SECTION C: FACIAL MOVEMENT & POSITIVE RAPPORT OBSERVATIONS) Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.796 0.835 0.882 rg
+51.0236220472441033 481.8899999999999295 Td
+(• Positive Rapport / Smiles: 4 smile event\(s\) | Engagement Level: 0% \("Neutral"\)) Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.796 0.835 0.882 rg
+51.0236220472441033 464.8821259842518998 Td
+(• Eyebrow Tracking: "Furrowed"   |   Mouth Articulation: "Idle") Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.796 0.835 0.882 rg
+51.0236220472441033 447.8742519685038701 Td
+(• Dynamic facial expression events recorded: 87 \(Smiles: 4\)) Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.796 0.835 0.882 rg
+51.0236220472441033 433.7010236220471597 Td
+(  - 01:03 - 01:05: Eyebrow movement \(Furrowed\) \(2.0s\)) Tj
+ET
+0.07 0.09 0.15 rg
+45.354330708661422 408.1892125984251152 m
+549.9212598425197029 408.1892125984251152 l
+553.0523229911667613 408.1892125984251152 555.5905511811024553 405.6509844084894212 555.5905511811024553 402.5199212598424765 c
+555.5905511811024553 328.8191338582676622 l
+555.5905511811024553 325.6880707096206606 552.4594880324553969 323.1498425196849666 549.9212598425197029 323.1498425196849666 c
+45.354330708661422 323.1498425196849666 l
+42.2232675600144063 323.1498425196849666 39.6850393700787407 326.2809056683319682 39.6850393700787407 328.8191338582676622 c
+39.6850393700787407 402.5199212598424765 l
+39.6850393700787407 405.6509844084894212 42.8161025187257636 408.1892125984251152 45.354330708661422 408.1892125984251152 c
+h
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.133 0.773 0.369 rg
+51.0236220472441033 391.1813385826770855 Td
+(SECTION D: POSTURE & SPINAL STABILITY ANALYSIS) Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.796 0.835 0.882 rg
+51.0236220472441033 374.1734645669290558 Td
+(• Upright Posture Score: 50% \(Head Pose: Pitch Tilt, Spinal Alignment: Slouching Forward\)) Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.796 0.835 0.882 rg
+51.0236220472441033 357.1655905511810261 Td
+(• Posture Shifts: 22 event\(s\) detected:) Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.796 0.835 0.882 rg
+51.0236220472441033 342.9923622047243725 Td
+(  - 01:27 - 01:34 \(7.0s\): Posture shift \(Slouching Forward\)) Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.796 0.835 0.882 rg
+51.0236220472441033 330.2364566929132934 Td
+(  - 01:37 - 01:42 \(5.0s\): Posture shift \(Leaning Left/Right\)) Tj
+ET
+0.07 0.09 0.15 rg
+45.354330708661422 311.8112598425196325 m
+549.9212598425197029 311.8112598425196325 l
+553.0523229911667613 311.8112598425196325 555.5905511811024553 309.2730316525839385 555.5905511811024553 306.1419685039369369 c
+555.5905511811024553 249.4490551181101523 l
+555.5905511811024553 246.3179919694631508 552.4594880324553969 243.7797637795274852 549.9212598425197029 243.7797637795274852 c
+45.354330708661422 243.7797637795274852 l
+42.2232675600144063 243.7797637795274852 39.6850393700787407 246.9108269281744583 39.6850393700787407 249.4490551181101523 c
+39.6850393700787407 306.1419685039369369 l
+39.6850393700787407 309.2730316525839385 42.8161025187257636 311.8112598425196325 45.354330708661422 311.8112598425196325 c
+h
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.961 0.62 0.043 rg
+51.0236220472441033 294.8033858267715459 Td
+(SECTION E: FACE-TRACKING QUALITY & TECHNICAL AUDIT) Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.796 0.835 0.882 rg
+51.0236220472441033 277.7955118110235162 Td
+(• Face-Tracking Reliability: 70% \(Moderate\) | Face Detected: Yes) Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.58 0.639 0.722 rg
+51.0236220472441033 260.7876377952754865 Td
+(• Low-Confidence Intervals: None detected \(continuous signal fidelity\)) Tj
+ET
+0.07 0.09 0.15 rg
+45.354330708661422 232.4411811023621226 m
+549.9212598425197029 232.4411811023621226 l
+553.0523229911667613 232.4411811023621226 555.5905511811024553 229.9029529124264286 555.5905511811024553 226.7718897637794271 c
+555.5905511811024553 82.7718897637793845 l
+555.5905511811024553 79.6408266151323971 552.4594880324553969 77.1025984251967174 549.9212598425197029 77.1025984251967174 c
+45.354330708661422 77.1025984251967174 l
+42.2232675600144063 77.1025984251967174 39.6850393700787407 80.2336615738437047 39.6850393700787407 82.7718897637793845 c
+39.6850393700787407 226.7718897637794271 l
+39.6850393700787407 229.9029529124264286 42.8161025187257636 232.4411811023621226 45.354330708661422 232.4411811023621226 c
+h
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.753 0.518 0.988 rg
+51.0236220472441033 215.4333070866141497 Td
+(SECTION F: HR RECOMMENDATIONS \(TRANSCRIPT & BIOMETRICS\)) Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.796 0.835 0.882 rg
+51.0236220472441033 195.5907874015747439 Td
+(1. Candidate requires intensive training in professional communication; the attempt to question the interviewer about job placement mid-interview is a) Tj
+T* (critical lapse in professional conduct.) Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.796 0.835 0.882 rg
+51.0236220472441033 166.6774015748030706 Td
+(2. Technical preparation is non-existent for PM functions; candidate must learn the difference between feature implementation and product-level) Tj
+T* (architectural strategy.) Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.796 0.835 0.882 rg
+51.0236220472441033 137.7640157480315111 Td
+(3. Biometric performance was unacceptable with only 10% eye contact and 58 gaze breaks; immediate remediation in virtual interview presence and) Tj
+T* (engagement is required before further interviews.) Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.796 0.835 0.882 rg
+51.0236220472441033 108.8506299212598378 Td
+(4. Physical posture shows extreme disengagement, with 22 major shifts including sustained 100+ second periods of slouching; requires coaching on) Tj
+T* (maintaining professional presence.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 9172
+>>
+stream
+0.5670000000000001 w
+0.2 0.25 0.33 RG
+0.04 0.06 0.1 rg
+0. 841.8899999999999864 595.2755905511811534 -841.8897637795276978 re
+f
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+1. g
+39.6850393700787407 790.8663779527558972 Td
+(EVALUATION SUMMARY & VERBATIM INTERVIEW TRANSCRIPT) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.58 0.639 0.722 rg
+39.6850393700787407 771.0238582677164914 Td
+(Candidate: Sreerag G | Role: Product Manager \(Tech\) | Recommendation: No Hire | Responses: 7) Tj
+ET
+0.07 0.09 0.15 rg
+45.354330708661422 754.0159842519684616 m
+549.9212598425197029 754.0159842519684616 l
+553.0523229911667613 754.0159842519684616 555.5905511811024553 751.4777560620327677 555.5905511811024553 748.346692913385823 c
+555.5905511811024553 612.2837007874014716 l
+555.5905511811024553 609.152637638754527 552.4594880324553969 606.614409448818833 549.9212598425197029 606.614409448818833 c
+45.354330708661422 606.614409448818833 l
+42.2232675600144063 606.614409448818833 39.6850393700787407 609.7454725974658913 39.6850393700787407 612.2837007874014716 c
+39.6850393700787407 748.346692913385823 l
+39.6850393700787407 751.4777560620327677 42.8161025187257636 754.0159842519684616 45.354330708661422 754.0159842519684616 c
+h
+f
+BT
+/F1 7.5 Tf
+8.625 TL
+0.886 0.91 0.941 rg
+51.0236220472441033 737.0081102362204319 Td
+(Executive Summary: The candidate displayed a total lack of understanding regarding the Product Manager \(Tech\) role, repeatedly) Tj
+T* (regressing to basic developer task descriptions and failing to answer architectural or strategic questions. The interview was marked by) Tj
+T* (confusion regarding the role, an inability to articulate technical concepts, and complete absence of professional engagement or eye contact.) Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.886 0.91 0.941 rg
+51.0236220472441033 695.9057480314960458 Td
+(Technical Evaluation: The candidate failed to address any technical architecture queries. Responses were incoherent, focusing on) Tj
+T* (rudimentary CRUD operations rather than system design, latency management, or data pipeline architecture. The candidate demonstrated) Tj
+T* (no understanding of 'Build vs. Buy' logic or B2B SaaS scalability.) Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.886 0.91 0.941 rg
+51.0236220472441033 654.8033858267716596 Td
+(Communication Evaluation: The candidate was unprofessional, dismissive of the interview purpose, and failed to maintain a coherent) Tj
+T* (narrative. The response to Question 2, asking 'which job is here,' indicates a lack of preparation and awareness. Responses were) Tj
+T* (disjointed, off-topic, and lacked the structure expected of a professional.) Tj
+ET
+0.07 0.09 0.15 rg
+45.354330708661422 589.6065354330708033 m
+549.9212598425197029 589.6065354330708033 l
+553.0523229911667613 589.6065354330708033 555.5905511811024553 587.0683072431351093 555.5905511811024553 583.9372440944881646 c
+555.5905511811024553 454.1104724409447613 l
+555.5905511811024553 450.9794092922977597 552.4594880324553969 448.4411811023621226 549.9212598425197029 448.4411811023621226 c
+45.354330708661422 448.4411811023621226 l
+42.2232675600144063 448.4411811023621226 39.6850393700787407 451.5722442510091241 39.6850393700787407 454.1104724409447613 c
+39.6850393700787407 583.9372440944881646 l
+39.6850393700787407 587.0683072431351093 42.8161025187257636 589.6065354330708033 45.354330708661422 589.6065354330708033 c
+h
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.659 0.333 0.969 rg
+51.0236220472441033 572.5986614173227736 Td
+(Question 1: "Hello Sreerag! Welcome, and thank you for taking the time to speak with us today for the Product Manager \(Tech\) role. I've reviewed) Tj
+T* (your resume, and it's great to see how you've identified real-world problems-like campus asset tracking and interview readiness-and taken products) Tj
+T* (like **CampusCare** and **GazeTrack** all the way from requirements definition to live cloud deployment. Since you directed the development of) Tj
+T* (these applications using AI-assisted workflows, I'd like to explore your technical depth and how you think about system architecture and product) Tj
+T* (trade-offs. Let's start with **GazeTrack**: Looking at the tech stack, you used React and TypeScript on the frontend, along with both) Tj
+T* (**Node.js/Express** and **Python/FastAPI**, WebSockets for code execution, and OpenCV/MediaPipe for session telemetry, all deployed on Google) Tj
+T* (Cloud Run. Could you walk me through why you architected the backend using both Node.js/Express and Python/FastAPI, and explain how you) Tj
+T* (handled the real-time video telemetry and WebSocket code execution so that latency wouldn't degrade the candidate's coding experience?") Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.886 0.91 0.941 rg
+51.0236220472441033 477.3545669291337958 Td
+(Candidate Response: hello) Tj
+ET
+0.07 0.09 0.15 rg
+45.354330708661422 434.2679527559054122 m
+549.9212598425197029 434.2679527559054122 l
+553.0523229911667613 434.2679527559054122 555.5905511811024553 431.7297245659697182 555.5905511811024553 428.5986614173227167 c
+555.5905511811024553 310.6774015748030706 l
+555.5905511811024553 307.5463384261560691 552.4594880324553969 305.0081102362203751 549.9212598425197029 305.0081102362203751 c
+45.354330708661422 305.0081102362203751 l
+42.2232675600144063 305.0081102362203751 39.6850393700787407 308.1391733848673766 39.6850393700787407 310.6774015748030706 c
+39.6850393700787407 428.5986614173227167 l
+39.6850393700787407 431.7297245659697182 42.8161025187257636 434.2679527559054122 45.354330708661422 434.2679527559054122 c
+h
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.659 0.333 0.969 rg
+51.0236220472441033 417.2600787401573825 Td
+(Question 2: "It looks like there might have been a brief technical hiccup or perhaps you were just testing the connection! Let's dive back into the) Tj
+T* (technical architecture of **GazeTrack**. As a PM, you have to make trade-offs between speed, complexity, and performance. Using both a) Tj
+T* (Node.js/Express server and a Python/FastAPI backend adds a layer of architectural complexity. **Could you explain why you chose to split the) Tj
+T* (backend services between Node.js and Python rather than using a single language, and how you managed the communication between those) Tj
+T* (services to ensure that the GazeTrack telemetry data \(OpenCV/MediaPipe\) didn't interfere with or slow down the real-time code execution) Tj
+T* (environment?**") Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.886 0.91 0.941 rg
+51.0236220472441033 345.8270078740156919 Td
+(Candidate Response: which job is here I telling about I am come before that engineer post that engineer data engineer could you please tell me) Tj
+T* (which job is here to placement day) Tj
+ET
+0.07 0.09 0.15 rg
+45.354330708661422 290.8348818897636647 m
+549.9212598425197029 290.8348818897636647 l
+553.0523229911667613 290.8348818897636647 555.5905511811024553 288.2966536998280276 555.5905511811024553 285.1655905511810261 c
+555.5905511811024553 131.5277952755903925 l
+555.5905511811024553 128.396732126943391 552.4594880324553969 125.8585039370077112 549.9212598425197029 125.8585039370077112 c
+45.354330708661422 125.8585039370077112 l
+42.2232675600144063 125.8585039370077112 39.6850393700787407 128.9895670856546985 39.6850393700787407 131.5277952755903925 c
+39.6850393700787407 285.1655905511809124 l
+39.6850393700787407 288.2966536998279139 42.8161025187257636 290.8348818897636079 45.354330708661422 290.8348818897636079 c
+h
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.659 0.333 0.969 rg
+51.0236220472441033 273.827007874015635 Td
+(Question 3: "I appreciate you asking for that clarification, Sreerag. To be clear, we are interviewing you today for a **Product Manager \(Tech\)** role.) Tj
+T* (While your background is heavily focused on data engineering and development, this role is about bridging the gap between technical implementation) Tj
+T* (and user needs-essentially, being the person who decides *what* to build and *why*, rather than just writing the code for it. Since you have) Tj
+T* (experience building your own products from scratch, you already have the mindset of a PM. Let's pivot to that perspective: **When you were building) Tj
+T* (the "CampusCare" system, you had to define the requirements for asset maintenance. If you were to scale that product from a single college campus) Tj
+T* (to a multi-university platform, what would be the biggest technical or product hurdle you would face, and how would you prioritize the new features) Tj
+T* (needed to support multiple institutions?**") Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.886 0.91 0.941 rg
+51.0236220472441033 190.488425196850244 Td
+(Candidate Response: hello I will be campus care with a dynamic account The Other University head master can create a admin account and take) Tj
+T* (and build their own campus or college and environmental admin have the all control to creative delete and sending and the headmaster can tell the) Tj
+T* (students to create student account so that also can and report an asset damage and the faculty for that a can join us faculty mode and the app is) Tj
+T* (completely dynamic for all the college just because of it's have every customer session to create a different university or college St headmaster needs) Tj
+ET
+endstream
+endobj
+7 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 8 0 R
+>>
+endobj
+8 0 obj
+<<
+/Length 9680
+>>
+stream
+0.5670000000000001 w
+0.2 0.25 0.33 RG
+0.04 0.06 0.1 rg
+0. 841.8899999999999864 595.2755905511811534 -841.8897637795276978 re
+f
+0.07 0.09 0.15 rg
+45.354330708661422 790.8663779527558972 m
+549.9212598425197029 790.8663779527558972 l
+553.0523229911667613 790.8663779527558972 555.5905511811024553 788.3281497628202033 555.5905511811024553 785.1970866141731449 c
+555.5905511811024553 619.6537795275589815 l
+555.5905511811024553 616.5227163789119231 552.4594880324553969 613.9844881889763428 549.9212598425197029 613.9844881889763428 c
+45.354330708661422 613.9844881889763428 l
+42.2232675600144063 613.9844881889763428 39.6850393700787407 617.1155513376234012 39.6850393700787407 619.6537795275589815 c
+39.6850393700787407 785.1970866141731449 l
+39.6850393700787407 788.3281497628202033 42.8161025187257636 790.8663779527558972 45.354330708661422 790.8663779527558972 c
+h
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.659 0.333 0.969 rg
+51.0236220472441033 773.8585039370078675 Td
+(Question 4: "That's a solid architectural approach for a multi-tenant system-essentially moving from a single instance to a Software-as-a-Service) Tj
+T* (\(SaaS\) model where each university has its own isolated environment. As a Product Manager, scaling a system like this isn't just about the database) Tj
+T* (architecture; it's about the **onboarding experience and data security.** If you are opening this platform up to dozens of different universities, you are) Tj
+T* (going to encounter "data leakage" risks-where a student from one college might accidentally see or report assets belonging to another college.) Tj
+T* (**From a product design perspective, how would you design the "User Access Control" \(IAM\) system to ensure that an admin from University A has) Tj
+T* (absolute control over their own data while remaining completely siloed from University B, and what would be the first "Admin Dashboard" feature you) Tj
+T* (would build to help these new university headmasters get their campus set up quickly?**") Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.886 0.91 0.941 rg
+51.0236220472441033 690.5199212598424765 Td
+(Candidate Response: Currently this app for my college if the other colleges needs that I can generate a different database for them. I will create a) Tj
+T* (setup for creating different environmental accounts It headmaster as an admin. [Non-English Speech] their own colleges details assets and the I will) Tj
+T* (given a ID for students. and the ID linked with the environment that the current headmaster created admin account We can ensure that protection.) Tj
+T* (that if the ID is linked to a environment I mean admin account created that database. The student can only scan and report the assets to that) Tj
+T* (environment that created by admin In future I will definitely bid like this.) Tj
+ET
+0.07 0.09 0.15 rg
+45.354330708661422 599.8112598425195756 m
+549.9212598425197029 599.8112598425195756 l
+553.0523229911667613 599.8112598425195756 555.5905511811024553 597.2730316525839953 555.5905511811024553 594.1419685039369369 c
+555.5905511811024553 416.69314960629913 l
+555.5905511811024553 413.5620864576521285 552.4594880324553969 411.0238582677164914 549.9212598425197029 411.0238582677164914 c
+45.354330708661422 411.0238582677164914 l
+42.2232675600144063 411.0238582677164914 39.6850393700787407 414.154921416363436 39.6850393700787407 416.69314960629913 c
+39.6850393700787407 594.1419685039369369 l
+39.6850393700787407 597.2730316525839953 42.8161025187257636 599.8112598425195756 45.354330708661422 599.8112598425195756 c
+h
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.659 0.333 0.969 rg
+51.0236220472441033 582.8033858267715459 Td
+(Question 5: "That is a practical approach to data isolation-using unique IDs to map users to specific "environments" or tenant databases. As a) Tj
+T* (Product Manager, you are thinking about **data tenancy**, which is a critical concept in B2B SaaS products. Let's shift gears slightly. You mentioned) Tj
+T* (that in your current projects, you use **AI-assisted development** \(like GitHub Copilot or similar tools\) to build these applications. As a Product) Tj
+T* (Manager, you will often need to evaluate whether to build a feature from scratch, use an AI-assisted workflow, or integrate a third-party API. **If you) Tj
+T* (were tasked with adding an "Automated Damage Analysis" feature to CampusCare-where a student uploads a photo of a broken chair, and the) Tj
+T* (system automatically tells them the severity of the damage-how would you decide between building a custom Machine Learning model versus) Tj
+T* (integrating an existing AI service like AWS Rekognition or Google Vision API? What specific criteria would you use to make that "Build vs. Buy") Tj
+T* (decision?**") Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.886 0.91 0.941 rg
+51.0236220472441033 487.559291338582625 Td
+(Candidate Response: I will use same model with computer vision. and detect a product is damaged or not. Students can take a live video and the) Tj
+T* (model find any problem or We can verify that the students is a reporting wrong or can find its truth or not. and an analytical model for which products) Tj
+T* (are broken or damaged fastest And which is more stable? And which class or which students class are broke breaking the assets faster? How much) Tj
+T* (time? Take to solve a asset damage. from the faculty side [Non-English Speech] Which products are Take long. at the warranty time Automated) Tj
+T* (calculated funds. How much cost to repair a broken asset? We can this all find using the AI model.) Tj
+ET
+0.07 0.09 0.15 rg
+45.354330708661422 396.850629921259781 m
+549.9212598425197029 396.850629921259781 l
+553.0523229911667613 396.850629921259781 555.5905511811024553 394.312401731324087 555.5905511811024553 391.1813385826770855 c
+555.5905511811024553 285.1655905511810261 l
+555.5905511811024553 282.0345274025340245 552.4594880324553969 279.4962992125983305 549.9212598425197029 279.4962992125983305 c
+45.354330708661422 279.4962992125983305 l
+42.2232675600144063 279.4962992125983305 39.6850393700787407 282.6273623612453321 39.6850393700787407 285.1655905511810261 c
+39.6850393700787407 391.1813385826770855 l
+39.6850393700787407 394.312401731324087 42.8161025187257636 396.850629921259781 45.354330708661422 396.850629921259781 c
+h
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.659 0.333 0.969 rg
+51.0236220472441033 379.8427559055117513 Td
+(Question 6: "Good, thanks for thinking through that carefully. Insightful methodology. How do you continuously monitor concept drift and latency) Tj
+T* (degradation once that model is serving live real-time inference in production?") Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.886 0.91 0.941 rg
+51.0236220472441033 356.0317322834644642 Td
+(Candidate Response: The system will definitely faster than manual reporting. And the monitoring is perfect now. As a if an admin is created an asset) Tj
+T* (The lifetime monitoring is accessible. because we have to track we need to we have features to track the asset when it damaged warranty ending) Tj
+T* (date. What the count of damaged and repaired occurs is it the as it is table or ready for exam? If the asset is damaged on a class D classroom is) Tj
+T* (registered as Not ready for exam. We have these like all features. At the production stage, the exam readiness feature is become the best day. of our) Tj
+T* (system. We can get a premium from the render side and the production must be smooth, scalable. And it is the solution for that.) Tj
+ET
+0.07 0.09 0.15 rg
+45.354330708661422 265.3230708661416202 m
+549.9212598425197029 265.3230708661416202 l
+553.0523229911667613 265.3230708661416202 555.5905511811024553 262.7848426762059262 555.5905511811024553 259.6537795275589247 c
+555.5905511811024553 117.9214960629920057 l
+555.5905511811024553 114.7904329143449331 552.4594880324553969 112.2522047244094097 549.9212598425197029 112.2522047244094097 c
+45.354330708661422 112.2522047244094097 l
+42.2232675600144063 112.2522047244094097 39.6850393700787407 115.3832678730564112 39.6850393700787407 117.921496062992091 c
+39.6850393700787407 259.6537795275590383 l
+39.6850393700787407 262.7848426762060399 42.8161025187257636 265.3230708661417339 45.354330708661422 265.3230708661417339 c
+h
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.659 0.333 0.969 rg
+51.0236220472441033 248.3151968503935905 Td
+(Question 7: "That makes sense-focusing on the "Exam Readiness" state as a critical business metric for the college is exactly the kind of) Tj
+T* (outcome-oriented thinking a Product Manager needs. Since we are talking about production environments, let's look at the **Data Engineering** side) Tj
+T* (of your background. In a large-scale version of CampusCare, you'll be collecting thousands of data points: timestamps of damage, frequency of) Tj
+T* (reports, repair costs, and student behavior patterns. **If you were tasked with building a data pipeline to feed a Power BI dashboard for university) Tj
+T* (administrators, what would your architecture look like? Specifically, how would you handle the data flow from your operational MySQL database into) Tj
+T* (an analytical format \(like a data warehouse or data lake\) to ensure that the dashboard doesn't slow down the main application for the students and) Tj
+T* (faculty?**") Tj
+ET
+BT
+/F1 7.5 Tf
+8.625 TL
+0.886 0.91 0.941 rg
+51.0236220472441033 164.9766141732281994 Td
+(Candidate Response: The students can Quickly scan the unique ID QR code ID from the asset. When they saw the damaged product. The data will) Tj
+T* (send to the faculty and admin simultaneously. Hi admin can Mark their urgency if the classroom is needed for reason exam. Admin can urgency input) Tj
+T* (there. And the faculty can change the state of the asset into damaged) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R 7 0 R ]
+/Count 3
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+21 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+22 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 9 0 R
+/F2 10 0 R
+/F3 11 0 R
+/F4 12 0 R
+/F5 13 0 R
+/F6 14 0 R
+/F7 15 0 R
+/F8 16 0 R
+/F9 17 0 R
+/F10 18 0 R
+/F11 19 0 R
+/F12 20 0 R
+/F13 21 0 R
+/F14 22 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+23 0 obj
+<<
+/Producer (jsPDF 4.2.1)
+/CreationDate (D:20261123122413+05'30')
+>>
+endobj
+24 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 25
+0000000000 65535 f 
+0000033233 00000 n 
+0000035066 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000014003 00000 n 
+0000014140 00000 n 
+0000023364 00000 n 
+0000023501 00000 n 
+0000033302 00000 n 
+0000033427 00000 n 
+0000033558 00000 n 
+0000033692 00000 n 
+0000033830 00000 n 
+0000033954 00000 n 
+0000034083 00000 n 
+0000034215 00000 n 
+0000034351 00000 n 
+0000034479 00000 n 
+0000034606 00000 n 
+0000034735 00000 n 
+0000034868 00000 n 
+0000034970 00000 n 
+0000035318 00000 n 
+0000035404 00000 n 
+trailer
+<<
+/Size 25
+/Root 24 0 R
+/Info 23 0 R
+/ID [ <366F2AAC7D66C8C75FEFB1DDAB22C74E> <366F2AAC7D66C8C75FEFB1DDAB22C74E> ]
+>>
+startxref
+35508
+%%EOF

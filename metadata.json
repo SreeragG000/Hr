@@ -1,0 +1,11 @@
+{
+  "name": "HR Practice App",
+  "description": "interview simulator",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
